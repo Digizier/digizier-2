@@ -3,5 +3,9 @@ https://digizier.com/* https://www.digizier.com/:splat 301!
 http://digizier.com/* https://www.digizier.com/:splat 301!
 http://www.digizier.com/* https://www.digizier.com/:splat 301!
 
-# SPA Fallback
-/* /index.html 200
+# Spam Casino & Hacked URLs Cleanup (Explicit 404 to purge from Google Search)
+/2026/* /404.html 404
+/2020/* /404.html 404
+
+# Default 404 fallback for unmatched routes (prevents Soft 404 duplicate canonicals)
+/* /404.html 404
