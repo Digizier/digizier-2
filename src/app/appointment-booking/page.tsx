@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import confetti from "canvas-confetti";
 import {
@@ -54,6 +54,24 @@ export default function AppointmentBookingPage() {
   const [selectedTime, setSelectedTime] = useState(TIME_SLOTS[1]);
   const [selectedTimezone, setSelectedTimezone] = useState(TIMEZONES[0]);
   const [selectedTopic, setSelectedTopic] = useState(TOPICS[0]);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const serviceParam = params.get("service")?.toLowerCase() || "";
+    if (!serviceParam) return;
+    if (serviceParam.includes("whatsapp") || serviceParam.includes("ai agent")) {
+      setSelectedTopic(TOPICS[1]);
+    } else if (serviceParam.includes("n8n")) {
+      setSelectedTopic(TOPICS[2]);
+    } else if (serviceParam.includes("web") || serviceParam.includes("e-commerce")) {
+      setSelectedTopic(TOPICS[3]);
+    } else if (serviceParam.includes("process") || serviceParam.includes("consult")) {
+      setSelectedTopic(TOPICS[4]);
+    } else if (serviceParam.includes("marketing") || serviceParam.includes("ads")) {
+      setSelectedTopic(TOPICS[0]);
+    }
+  }, []);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [notes, setNotes] = useState("");
@@ -338,7 +356,7 @@ export default function AppointmentBookingPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-4 rounded-full bg-orange-500 hover:bg-orange-600 active:scale-[0.99] disabled:opacity-50 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full py-4 rounded-full bg-orange-700 hover:bg-orange-800 active:scale-[0.99] disabled:opacity-50 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
             >
               {loading ? (
                 <span>Formatting Details & Opening WhatsApp...</span>
@@ -349,8 +367,8 @@ export default function AppointmentBookingPage() {
                 </>
               )}
             </button>
-            <p className="text-[11px] text-neutral-500 text-center mt-2">
-              Free 30-minute discovery call via Google Meet or Phone. Zero sales pressure.
+            <p className="text-[11px] text-neutral-600 text-center mt-2">
+              Free 30-minute discovery call via Google Meet or Phone. Reply within 1 working day.
             </p>
           </div>
         </form>

@@ -1,16 +1,14 @@
 import React from "react";
-import { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import { BRAND_NAME, FOUNDER_NAME, EMAIL_CONTACT } from "@/lib/utils";
+import { BRAND_NAME, FOUNDER_NAME, buildPageMetadata } from "@/lib/utils";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: "Terms & Conditions",
-  description: `Terms of service and engagement terms for ${BRAND_NAME} and founder ${FOUNDER_NAME}.`,
-  alternates: {
-    canonical: "https://www.digizier.com/terms/",
-  },
-};
+  description:
+    "Terms of service, project scoping, 100% client code ownership, and ethical AI guidelines for Digizier and founder Nadir Habib in Karachi.",
+  path: "/terms/",
+});
 
 export default function TermsPage() {
   return (

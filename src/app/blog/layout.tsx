@@ -1,17 +1,17 @@
-import { Metadata } from "next";
+import { buildPageMetadata, BRAND_NAME } from "@/lib/utils";
 
-export const metadata: Metadata = {
-  title: "Articles & Automation Insights",
+const base = buildPageMetadata({
+  title: "Karachi Cost Guides & AI Blog",
   description:
-    "Actionable guides and strategies on Meta Conversions API (CAPI), autonomous WhatsApp AI agents, n8n automation, and zero-load web architecture.",
-  alternates: {
-    canonical: "https://www.digizier.com/blog/",
-  },
-  openGraph: {
-    title: "Articles & Automation Insights | Digizier",
-    description:
-      "Actionable guides and strategies on Meta Conversions API (CAPI), autonomous WhatsApp AI agents, n8n automation, and zero-load web architecture.",
-    url: "https://www.digizier.com/blog/",
+    "PKR pricing guides and playbooks on WhatsApp AI chatbots, Meta & Google Ads, n8n workflow automation, and fast Next.js websites in Karachi.",
+  path: "/blog/",
+});
+
+export const metadata = {
+  ...base,
+  title: {
+    default: "Karachi Cost Guides & AI Blog",
+    template: `%s | ${BRAND_NAME}`,
   },
 };
 

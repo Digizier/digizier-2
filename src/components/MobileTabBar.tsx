@@ -61,7 +61,7 @@ export default function MobileTabBar() {
                   className={`w-12 h-12 rounded-full flex items-center justify-center shadow-md transition-transform duration-200 group-active:scale-95 ${
                     isActive
                       ? "bg-neutral-900 text-white ring-4 ring-orange-100"
-                      : "bg-orange-500 text-white hover:bg-orange-600 ring-4 ring-white"
+                      : "bg-orange-700 text-white hover:bg-orange-800 ring-4 ring-white"
                   }`}
                 >
                   <Icon className="w-5 h-5" />

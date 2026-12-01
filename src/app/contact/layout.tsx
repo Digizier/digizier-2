@@ -1,19 +1,11 @@
-import { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/utils";
 
-export const metadata: Metadata = {
-  title: "Contact Us & Project Inquiry",
+export const metadata = buildPageMetadata({
+  title: "Contact Digizier Karachi — Project Inquiry",
   description:
-    "Reach out to Digizier in Karachi. Inquire about performance ads, WhatsApp AI bots, or workflow automation with direct WhatsApp support from Nadir Habib.",
-  alternates: {
-    canonical: "https://www.digizier.com/contact/",
-  },
-  openGraph: {
-    title: "Contact Digizier — Send Project Inquiry",
-    description:
-      "Reach out to Digizier in Karachi. Inquire about performance ads, WhatsApp AI bots, or workflow automation with direct WhatsApp support.",
-    url: "https://www.digizier.com/contact/",
-  },
-};
+    "Contact Digizier in Karachi for Meta/Google Ads, WhatsApp AI chatbots, or n8n automation. Direct WhatsApp (+92 322 2685868) and inquiry form.",
+  path: "/contact/",
+});
 
 export default function ContactLayout({
   children,

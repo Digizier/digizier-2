@@ -1,19 +1,12 @@
-import { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/utils";
 
-export const metadata: Metadata = {
-  title: "AI Studio & Image Generator",
+export const metadata = buildPageMetadata({
+  title: "AI Studio & Image Prompt Composer",
   description:
-    "Experiment with Digizier's AI Studio prompt generator and visual composer for marketing campaigns and creative concept generation.",
-  alternates: {
-    canonical: "https://www.digizier.com/image-generator/",
-  },
-  openGraph: {
-    title: "AI Studio & Image Generator | Digizier",
-    description:
-      "Experiment with Digizier's AI Studio prompt generator and visual composer for marketing campaigns and creative concept generation.",
-    url: "https://www.digizier.com/image-generator/",
-  },
-};
+    "Interactive AI Studio prompt composer for marketing creatives, aspect ratios, and visual campaign concepts.",
+  path: "/image-generator/",
+  noindex: true,
+});
 
 export default function ImageGeneratorLayout({
   children,

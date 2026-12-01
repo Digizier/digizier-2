@@ -1,16 +1,14 @@
 import React from "react";
-import { Metadata } from "next";
 import Link from "next/link";
-import { ShieldCheck, ArrowLeft } from "lucide-react";
-import { BRAND_NAME, FOUNDER_NAME, EMAIL_CONTACT } from "@/lib/utils";
+import { ArrowLeft } from "lucide-react";
+import { BRAND_NAME, FOUNDER_NAME, buildPageMetadata } from "@/lib/utils";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: "Privacy Policy",
-  description: `Privacy policy and data protection practices for ${BRAND_NAME} and founder ${FOUNDER_NAME}.`,
-  alternates: {
-    canonical: "https://www.digizier.com/privacy-policy/",
-  },
-};
+  description:
+    "Privacy policy and data protection standards for Digizier and founder Nadir Habib in Karachi: zero data sale and transparent inquiry handling.",
+  path: "/privacy-policy/",
+});
 
 export default function PrivacyPolicyPage() {
   return (

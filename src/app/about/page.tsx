@@ -22,16 +22,15 @@ import {
   BRAND_NAME,
   WHATSAPP_DISPLAY,
   getWhatsAppUrl,
+  buildPageMetadata,
 } from "@/lib/utils";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: `About ${FOUNDER_NAME} — Founder & CEO`,
   description:
-    "Meet Nadir Habib, CEO of Digizier in Karachi. Expert in high-ROAS Meta & Google ad funnels, WhatsApp AI chatbots, and automated n8n workflow systems.",
-  alternates: {
-    canonical: "https://www.digizier.com/about/",
-  },
-};
+    "Meet Nadir Habib, CEO of Digizier in Karachi. Specialist in Meta & Google Ads, WhatsApp AI chatbots, n8n automation & sub-second Next.js builds.",
+  path: "/about/",
+});
 
 export default function AboutPage() {
   return (
@@ -57,7 +56,7 @@ export default function AboutPage() {
             <Link
               href="/appointment-booking/"
               prefetch={false}
-              className="px-6 py-3 rounded-full bg-orange-500 hover:bg-orange-600 active:scale-[0.98] text-white font-bold text-xs sm:text-sm shadow-sm transition-all flex items-center gap-2"
+              className="px-6 py-3 rounded-full bg-orange-700 hover:bg-orange-800 active:scale-[0.98] text-white font-bold text-xs sm:text-sm shadow-sm transition-all flex items-center gap-2"
             >
               <Calendar className="w-4 h-4" />
               <span>Schedule 30-Min Strategy Call</span>
@@ -180,7 +179,7 @@ export default function AboutPage() {
           <ul className="space-y-3 text-sm text-neutral-700">
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
-              <span><strong>Zero Infrastructure Waste:</strong> Static exports on Cloudflare and Vercel for \$0 monthly serverless fees.</span>
+              <span><strong>Zero Infrastructure Waste:</strong> Static exports on Cloudflare and Vercel for $0 monthly serverless fees.</span>
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
@@ -206,7 +205,7 @@ export default function AboutPage() {
           <Link
             href="/appointment-booking/"
             prefetch={false}
-            className="w-full sm:w-auto px-7 py-3 rounded-full bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
+            className="w-full sm:w-auto px-7 py-3 rounded-full bg-orange-700 hover:bg-orange-800 text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
           >
             Book 30-Min Strategy Call
           </Link>

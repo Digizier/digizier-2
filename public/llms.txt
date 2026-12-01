@@ -1,33 +1,47 @@
 # Digizier
 
-> Digital marketing and AI automation agency based in Karachi, Pakistan. Founded and led by Nadir Habib. Specializing in high-ROAS Meta and Google advertising funnels, 24/7 autonomous WhatsApp AI customer and sales bots, and n8n workflow integration pipelines.
+> Digital marketing and AI automation agency in Karachi, Pakistan, founded and led by Nadir Habib. Specializes in Meta & Google Ads (with server-side CAPI), official WhatsApp Cloud API AI chatbots (English, Urdu & Roman Urdu), n8n workflow automation, business process automation, and sub-second Next.js websites with transparent PKR starting prices.
 
-## About Digizier
-- **Founder & CEO:** Nadir Habib
-- **Headquarters:** Karachi, Sindh, Pakistan (Serving clients across Pakistan, USA, UK, UAE, and globally)
-- **Official Website:** https://www.digizier.com
-- **Direct WhatsApp:** +92 322 2685688
-- **Primary Contact Email:** info@digizier.com
+Digizier operates as a Karachi Service-Area Business serving DHA, Clifton, Gulshan-e-Iqbal, PECHS, Shahrah-e-Faisal, Bahadurabad, North Nazimabad, Korangi, and SITE—as well as remote clients across Pakistan, UAE, UK, US, and Canada. Official contact: +92 322 2685868 | info@digizier.com | Mon–Sat 9:00 AM – 9:00 PM PKT (replies within 1 working day).
 
-## Core Agency Services
-1. **Performance Digital Marketing:** Data-driven Meta (Facebook & Instagram) and Google ad campaigns with server-side Meta Conversions API (CAPI) tracking for e-commerce and lead generation.
-2. **AI Agents & WhatsApp Bots:** Bilingual (English & Urdu) autonomous AI sales assistants and customer support bots that qualify leads, handle inquiries, and confirm orders 24/7.
-3. **n8n Workflow Automation:** Automated webhook pipelines integrating CRMs, payment gateways, Google Sheets, email alerts, and couriers without recurring third-party platform costs.
-4. **High-Speed Web & E-Commerce Systems:** Next.js static web architectures delivering sub-second page loads with zero serverless hosting expense.
-5. **Business Process Automation:** Structured operational audits and workflow engineering to eliminate repetitive manual bottlenecks.
+## Core Hub & Pricing
 
-## Key Links & Resources
-- **Homepage:** https://www.digizier.com/
-- **Services:** https://www.digizier.com/services/
-- **About Founder:** https://www.digizier.com/about/
-- **Selected Work & Portfolio:** https://www.digizier.com/portfolio/
-- **Book a Strategy Call:** https://www.digizier.com/appointment-booking/
-- **Contact & Inquiries:** https://www.digizier.com/contact/
-- **Articles & Insights:** https://www.digizier.com/blog/
-- **AI Studio:** https://www.digizier.com/image-generator/
+- [Homepage](https://www.digizier.com/): Karachi digital marketing & AI automation agency overview, services, and FAQs.
+- [Karachi Agency Hub](https://www.digizier.com/digital-marketing-agency-karachi/): Local Karachi service areas, PKR starting prices, and industry playbooks.
+- [PKR Pricing Packages](https://www.digizier.com/pricing/): Transparent starting PKR rates (Meta Ads from PKR 20,000/mo, Google Ads from PKR 22,000/mo, WhatsApp AI bots from PKR 25,000, n8n from PKR 15,000, Next.js sites from PKR 25,000; ad spend paid directly to platforms).
+- [Services Overview](https://www.digizier.com/services/): Full-spectrum capabilities, deliverables, and execution steps.
+- [Portfolio & Case Studies](https://www.digizier.com/portfolio/): Client builds including Dana Groups Dubai, Nivasa Builds Canada, ekglobal Capital, Imani's Collection, ElectricPartsOnline, and New Taj Palace.
+- [Book Strategy Call](https://www.digizier.com/appointment-booking/): Free 30-minute discovery call scheduler with Nadir Habib.
+- [Contact Us](https://www.digizier.com/contact/): Direct WhatsApp (+92 322 2685868), email (info@digizier.com), and project inquiry form.
 
-## Optional / Technical Notes
-- Architecture: Next.js Static Export (zero serverless runtime, pure CDN edge delivery).
-- Canonical URL: https://www.digizier.com/
-- Robots File: https://www.digizier.com/robots.txt
-- Sitemap: https://www.digizier.com/sitemap.xml
+## Karachi Service Pages
+
+- [AI Automation Agency Karachi](https://www.digizier.com/services/ai-automation-karachi/): Custom tool-calling AI agents & RAG workflows from PKR 25,000.
+- [WhatsApp AI Chatbot Karachi](https://www.digizier.com/services/whatsapp-ai-chatbot-karachi/): Official WhatsApp Cloud API bilingual sales & COD bots from PKR 25,000 setup + PKR 5,000/mo optional support.
+- [n8n Workflow Automation Karachi](https://www.digizier.com/services/n8n-automation-karachi/): Self-hosted and cloud n8n pipelines from PKR 15,000 per workflow.
+- [Meta Ads Agency Karachi](https://www.digizier.com/services/meta-ads-karachi/): Facebook & Instagram Ads with Meta CAPI from PKR 20,000/mo (ad spend separate).
+- [Google Ads Agency Karachi](https://www.digizier.com/services/google-ads-karachi/): Search & Performance Max lead campaigns from PKR 22,000/mo (ad spend separate).
+- [Web Development Company Karachi](https://www.digizier.com/services/web-development-karachi/): Sub-second Next.js websites from PKR 25,000 ($0 monthly serverless compute).
+- [E-Commerce Website Karachi](https://www.digizier.com/services/ecommerce-website-karachi/): Custom COD & local payment stores (Next.js / WooCommerce; no Shopify) from PKR 45,000.
+- [Business Process Automation Karachi](https://www.digizier.com/services/business-process-automation-karachi/): Operational automation integrating TCS/Leopards/Trax, Raast/JazzCash alerts & CRM from PKR 35,000.
+
+## Karachi Industry Playbooks
+
+- [E-Commerce Marketing & Automation Karachi](https://www.digizier.com/industries/ecommerce-karachi/): Meta CAPI + WhatsApp COD verification + courier sync.
+- [Clinics & Healthcare Marketing Karachi](https://www.digizier.com/industries/clinics-karachi/): Local patient ads + 24/7 WhatsApp AI appointment receptionist.
+- [Real Estate Marketing & AI Karachi](https://www.digizier.com/industries/real-estate-karachi/): Local & overseas Pakistani buyer qualification.
+- [Restaurants & Banquets Karachi](https://www.digizier.com/industries/restaurants-karachi/): Direct WhatsApp ordering & banquet inquiry estimators.
+
+## PKR Cost Guides & Articles
+
+- [WhatsApp Chatbot Cost in Pakistan](https://www.digizier.com/blog/whatsapp-chatbot-cost-pakistan/): Setup, monthly support, and Meta Cloud API conversation charges.
+- [Website Cost in Karachi](https://www.digizier.com/blog/website-cost-karachi/): Landing pages, corporate Next.js sites, and custom COD store rates.
+- [Digital Marketing Cost in Karachi](https://www.digizier.com/blog/digital-marketing-cost-karachi/): Separating agency management fees from direct Meta/Google ad spend.
+- [n8n vs Zapier in Pakistan](https://www.digizier.com/blog/n8n-vs-zapier-pakistan/): Cost and privacy comparison at 50,000+ monthly tasks.
+- [WhatsApp Business Automation Guide Karachi](https://www.digizier.com/blog/whatsapp-automation-karachi-guide/): Step-by-step Cloud API + n8n + COD confirmation pipeline.
+
+## Optional
+
+- [About Nadir Habib](https://www.digizier.com/about/): Founder background and engineering standards.
+- [Privacy Policy](https://www.digizier.com/privacy-policy/): Data handling and zero data sale commitment.
+- [Terms & Conditions](https://www.digizier.com/terms/): Client ownership and ethical AI usage terms.

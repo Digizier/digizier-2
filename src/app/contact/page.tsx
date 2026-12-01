@@ -18,7 +18,8 @@ import {
   FOUNDER_NAME,
   FOUNDER_LOCATION,
   WHATSAPP_DISPLAY,
-  EMAIL_CONTACT,
+  PHONE_TEL,
+  KARACHI_AREAS,
   getWhatsAppUrl,
   formatContactWhatsAppMessage,
 } from "@/lib/utils";
@@ -142,20 +143,26 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Location */}
-              <div className="p-4 rounded-2xl bg-gray-50 border border-gray-100 flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center">
+              {/* Location & Hours */}
+              <div className="p-4 rounded-2xl bg-gray-50 border border-gray-100 flex items-start gap-3">
+                <div className="w-10 h-10 rounded-full bg-orange-100 text-orange-700 flex items-center justify-center flex-shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
-                <div>
-                  <span className="text-xs text-neutral-500 font-medium block">
-                    Headquarters
+                <div className="space-y-1">
+                  <span className="text-xs text-neutral-600 font-medium block">
+                    Service Area & Hours
                   </span>
-                  <strong className="text-neutral-900 font-bold">
-                    {FOUNDER_LOCATION}
+                  <strong className="text-neutral-900 font-bold block">
+                    {FOUNDER_LOCATION} (Service-Area Agency)
                   </strong>
-                  <span className="text-xs text-neutral-500 block">
-                    Serving clients locally in Pakistan and globally
+                  <span className="text-xs text-neutral-600 block">
+                    Serving {KARACHI_AREAS.slice(0, 6).join(", ")} & worldwide remotely
+                  </span>
+                  <span className="text-xs text-neutral-600 block">
+                    Mon–Sat: 9:00 AM – 9:00 PM PKT • Call:{" "}
+                    <a href={`tel:${PHONE_TEL}`} className="font-semibold text-neutral-900 hover:text-orange-700">
+                      {WHATSAPP_DISPLAY}
+                    </a>
                   </span>
                 </div>
               </div>
@@ -348,7 +355,7 @@ export default function ContactPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full py-4 rounded-xl bg-orange-500 hover:bg-orange-600 disabled:opacity-50 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
+                  className="w-full py-4 rounded-xl bg-orange-700 hover:bg-orange-800 disabled:opacity-50 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
                 >
                   {loading ? (
                     <span>Formatting Details & Opening WhatsApp...</span>
@@ -360,8 +367,8 @@ export default function ContactPage() {
                   )}
                 </button>
 
-                <p className="text-[11px] text-neutral-500 text-center pt-1">
-                  Protected with zero data sharing. Backed up locally in browser for offline safety.
+                <p className="text-[11px] text-neutral-600 text-center pt-1">
+                  Replies within 1 working day (Mon–Sat). Submitting formats your brief and opens WhatsApp directly with Nadir Habib.
                 </p>
               </form>
             )}

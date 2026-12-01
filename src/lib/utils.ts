@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -7,17 +8,38 @@ export function cn(...inputs: ClassValue[]) {
 
 export const FOUNDER_NAME = "Nadir Habib";
 export const BRAND_NAME = "Digizier";
+export const SITE_URL = "https://www.digizier.com";
 export const FOUNDER_LOCATION = "Karachi, Pakistan";
 export const FOUNDER_TITLE = "CEO & Founder of Digizier";
 export const FOUNDER_ROLE = "Digital Marketer & AI Automation Specialist";
-export const BRAND_TAGLINE = "Digital Marketer & AI Automation";
+export const BRAND_TAGLINE = "Digital Marketing & AI Automation Agency — Karachi";
 
-export const WHATSAPP_NUMBER = "92322268568";
-export const WHATSAPP_DISPLAY = "+92 322 2685688";
+export const WHATSAPP_NUMBER = "923222685868";
+export const WHATSAPP_DISPLAY = "+92 322 2685868";
+export const PHONE_TEL = "+923222685868";
 export const EMAIL_CONTACT = "info@digizier.com";
+
+export const KARACHI_AREAS = [
+  "DHA Karachi",
+  "Clifton",
+  "Gulshan-e-Iqbal",
+  "PECHS",
+  "Shahrah-e-Faisal",
+  "Bahadurabad",
+  "North Nazimabad",
+  "Gulistan-e-Johar",
+  "Korangi Industrial Area",
+  "SITE Area",
+  "I.I. Chundrigar Road",
+  "Saddar",
+];
 
 export const SOCIAL_LINKS = {
   website: "https://www.digizier.com/",
+  linkedin: "https://www.linkedin.com/in/nadir-habib",
+  facebook: "https://www.facebook.com/digizier",
+  instagram: "https://www.instagram.com/digizier",
+  youtube: "https://www.youtube.com/@digizier",
 };
 
 /**
@@ -91,4 +113,63 @@ export function formatBookingWhatsAppMessage(data: {
     `━━━━━━━━━━━━━━━━━━━━`,
     `⚡ _Booked via digizier.com 30-Min Strategy Portal_`,
   ].join("\n");
+}
+
+/**
+ * Generates consistent canonical, OpenGraph, and Twitter metadata for subpages
+ */
+export function buildPageMetadata({
+  title,
+  description,
+  path,
+  type = "website",
+  noindex = false,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  type?: "website" | "article";
+  noindex?: boolean;
+}): Metadata {
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+  const fullUrl = `${SITE_URL}${normalizedPath}`;
+  const ogTitle = `${title} | ${BRAND_NAME}`;
+
+  return {
+    title,
+    description,
+    alternates: {
+      canonical: fullUrl,
+    },
+    ...(noindex
+      ? {
+          robots: {
+            index: false,
+            follow: true,
+          },
+        }
+      : {}),
+    openGraph: {
+      type,
+      locale: "en_PK",
+      url: fullUrl,
+      title: ogTitle,
+      description,
+      siteName: BRAND_NAME,
+      images: [
+        {
+          url: "/images/nadir-habib.jpg",
+          width: 1024,
+          height: 1024,
+          alt: `${FOUNDER_NAME} - ${FOUNDER_TITLE}`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: ogTitle,
+      description,
+      images: ["/images/nadir-habib.jpg"],
+    },
+  };
 }

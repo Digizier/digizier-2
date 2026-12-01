@@ -8,10 +8,11 @@ import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import {
   BRAND_NAME,
   FOUNDER_NAME,
-  FOUNDER_LOCATION,
   FOUNDER_TITLE,
   EMAIL_CONTACT,
   WHATSAPP_DISPLAY,
+  SOCIAL_LINKS,
+  KARACHI_AREAS,
 } from "@/lib/utils";
 
 export const viewport: Viewport = {
@@ -24,27 +25,14 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.digizier.com"),
   title: {
-    default: `${BRAND_NAME} — Digital Marketing & AI Automation Agency`,
+    default: `${BRAND_NAME} — Digital Marketing & AI Agency Karachi`,
     template: `%s | ${BRAND_NAME}`,
   },
   description:
-    "Scale revenue with high-ROAS Meta & Google ads and automate operations with custom AI WhatsApp bots and n8n pipelines by Nadir Habib in Karachi, Pakistan.",
+    "Karachi digital marketing & AI automation agency. Meta & Google Ads, WhatsApp AI bots, n8n workflows & Next.js websites with transparent PKR pricing.",
   alternates: {
     canonical: "https://www.digizier.com/",
   },
-  keywords: [
-    "Digital Marketing Agency",
-    "Digital Marketing Agency Karachi",
-    "AI Automation",
-    "AI Agents Pakistan",
-    "Meta Ads Pakistan",
-    "Google Ads Scaling",
-    "n8n Automation",
-    "WhatsApp AI Chatbots",
-    "Nadir Habib",
-    "Digizier",
-    "Karachi Pakistan",
-  ],
   authors: [{ name: FOUNDER_NAME, url: "https://www.digizier.com" }],
   creator: FOUNDER_NAME,
   publisher: BRAND_NAME,
@@ -55,11 +43,11 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "en_PK",
     url: "https://www.digizier.com/",
-    title: `${BRAND_NAME} — Digital Marketing & AI Automation Agency`,
+    title: `${BRAND_NAME} — Digital Marketing & AI Automation Agency in Karachi`,
     description:
-      "Scale revenue with high-ROAS Meta & Google ads and automate operations with custom AI WhatsApp bots and n8n pipelines by Nadir Habib in Karachi, Pakistan.",
+      "Scale customer acquisition in Karachi and globally with performance Meta & Google Ads, custom WhatsApp AI chatbots, n8n automation, and Next.js websites.",
     siteName: BRAND_NAME,
     images: [
       {
@@ -72,9 +60,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${BRAND_NAME} — Digital Marketing & AI Automation`,
+    title: `${BRAND_NAME} — Digital Marketing & AI Automation Agency in Karachi`,
     description:
-      "High-ROAS advertising campaigns and autonomous AI agent workflows by Nadir Habib in Karachi.",
+      "High-ROAS Meta/Google ads, WhatsApp AI chatbots, and n8n automation in Karachi by Nadir Habib.",
     images: ["/images/nadir-habib.jpg"],
   },
   robots: {
@@ -99,6 +87,18 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://www.digizier.com/#website",
+        url: "https://www.digizier.com/",
+        name: BRAND_NAME,
+        description:
+          "Digital marketing and AI automation agency in Karachi, Pakistan.",
+        inLanguage: "en-PK",
+        publisher: {
+          "@id": "https://www.digizier.com/#organization",
+        },
+      },
+      {
         "@type": "ProfessionalService",
         "@id": "https://www.digizier.com/#organization",
         name: BRAND_NAME,
@@ -106,29 +106,38 @@ export default function RootLayout({
         logo: "https://www.digizier.com/logo.png",
         image: "https://www.digizier.com/images/nadir-habib.jpg",
         description:
-          "Digital marketing and AI automation agency specializing in performance Meta/Google ads, bilingual WhatsApp AI bots, and n8n workflow systems.",
+          "Digital marketing and AI automation agency in Karachi, Pakistan specializing in performance Meta & Google Ads, bilingual WhatsApp AI chatbots, n8n workflow automation, and high-speed Next.js websites.",
         email: EMAIL_CONTACT,
         telephone: WHATSAPP_DISPLAY,
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Karachi, Pakistan",
           addressLocality: "Karachi",
           addressRegion: "Sindh",
           postalCode: "75500",
           addressCountry: "PK",
         },
+        serviceArea: {
+          "@type": "GeoCircle",
+          geoMidpoint: {
+            "@type": "GeoCoordinates",
+            latitude: 24.8607,
+            longitude: 67.0011,
+          },
+          geoRadius: "50000",
+        },
         sameAs: [
-          "https://www.linkedin.com/in/nadir-habib",
-          "https://www.facebook.com/digizier",
-          "https://www.instagram.com/digizier",
-          "https://x.com/digizier",
-          "https://www.youtube.com/@digizier",
+          SOCIAL_LINKS.linkedin,
+          SOCIAL_LINKS.facebook,
+          SOCIAL_LINKS.instagram,
+          SOCIAL_LINKS.youtube,
         ],
         areaServed: [
+          ...KARACHI_AREAS.map((area) => `${area}, Karachi`),
+          "Karachi",
           "Pakistan",
-          "United States",
-          "United Kingdom",
           "United Arab Emirates",
+          "United Kingdom",
+          "United States",
           "Worldwide",
         ],
         knowsAbout: [
@@ -137,9 +146,25 @@ export default function RootLayout({
           "Meta Ads",
           "Google Ads",
           "AI Agents",
+          "WhatsApp AI Chatbots",
           "n8n Workflow Automation",
-          "WhatsApp Chatbots",
+          "Business Process Automation",
           "Next.js Web Development",
+        ],
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+            ],
+            opens: "09:00",
+            closes: "21:00",
+          },
         ],
         contactPoint: {
           "@type": "ContactPoint",
@@ -149,11 +174,9 @@ export default function RootLayout({
           availableLanguage: ["English", "Urdu"],
         },
         founder: {
-          "@type": "Person",
-          name: FOUNDER_NAME,
-          jobTitle: FOUNDER_TITLE,
+          "@id": "https://www.digizier.com/#founder",
         },
-        priceRange: "$$",
+        priceRange: "PKR 15,000 - PKR 150,000+",
       },
       {
         "@type": "Person",
@@ -165,18 +188,17 @@ export default function RootLayout({
         },
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Karachi, Pakistan",
           addressLocality: "Karachi",
           addressRegion: "Sindh",
           postalCode: "75500",
           addressCountry: "PK",
         },
-        url: "https://www.digizier.com",
+        url: "https://www.digizier.com/about/",
         sameAs: [
-          "https://www.linkedin.com/in/nadir-habib",
-          "https://www.facebook.com/digizier",
-          "https://www.instagram.com/digizier",
-          "https://x.com/digizier",
+          SOCIAL_LINKS.linkedin,
+          SOCIAL_LINKS.facebook,
+          SOCIAL_LINKS.instagram,
+          SOCIAL_LINKS.youtube,
         ],
       },
       {
@@ -187,23 +209,23 @@ export default function RootLayout({
           {
             "@type": "SiteNavigationElement",
             position: 1,
-            name: "Services",
-            description: "Performance Meta/Google ads, AI WhatsApp bots, and n8n workflows",
-            url: "https://www.digizier.com/services/",
+            name: "Karachi Agency",
+            description: "Digital marketing and AI automation services across Karachi",
+            url: "https://www.digizier.com/digital-marketing-agency-karachi/",
           },
           {
             "@type": "SiteNavigationElement",
             position: 2,
-            name: "About Us",
-            description: "About Nadir Habib, CEO & Founder of Digizier in Karachi",
-            url: "https://www.digizier.com/about/",
+            name: "Services",
+            description: "Meta/Google ads, WhatsApp AI bots, n8n workflows, web & BPA",
+            url: "https://www.digizier.com/services/",
           },
           {
             "@type": "SiteNavigationElement",
             position: 3,
-            name: "Contact Us",
-            description: "Direct WhatsApp consultation and project inquiry form",
-            url: "https://www.digizier.com/contact/",
+            name: "PKR Pricing",
+            description: "Transparent starting PKR pricing for marketing, AI & web",
+            url: "https://www.digizier.com/pricing/",
           },
           {
             "@type": "SiteNavigationElement",
@@ -215,16 +237,16 @@ export default function RootLayout({
           {
             "@type": "SiteNavigationElement",
             position: 5,
-            name: "Book Strategy Call",
-            description: "Book a 30-minute discovery call with Nadir Habib",
-            url: "https://www.digizier.com/appointment-booking/",
+            name: "Guides & Cost Breakdown",
+            description: "Practical Karachi cost guides on chatbots, ads, n8n & websites",
+            url: "https://www.digizier.com/blog/",
           },
           {
             "@type": "SiteNavigationElement",
             position: 6,
-            name: "Articles & Insights",
-            description: "Practical guides on marketing funnels and autonomous AI agents",
-            url: "https://www.digizier.com/blog/",
+            name: "Book Strategy Call",
+            description: "Book a 30-minute discovery call with Nadir Habib",
+            url: "https://www.digizier.com/appointment-booking/",
           },
         ],
       },

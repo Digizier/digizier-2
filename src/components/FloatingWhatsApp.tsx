@@ -37,7 +37,7 @@ export default function FloatingWhatsApp() {
         target="_blank"
         rel="noopener noreferrer"
         onMouseEnter={() => setShowTooltip(true)}
-        className="group relative flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg shadow-emerald-500/25 hover:scale-105 active:scale-95 transition-all duration-200"
+        className="group relative flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white shadow-lg shadow-emerald-700/25 hover:scale-105 active:scale-95 transition-all duration-200"
         aria-label={`Chat with Nadir Habib on WhatsApp at ${WHATSAPP_DISPLAY}`}
       >
         <MessageCircle className="w-6 h-6 sm:w-7 sm:h-7 fill-white" />

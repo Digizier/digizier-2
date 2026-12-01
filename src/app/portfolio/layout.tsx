@@ -1,17 +1,17 @@
-import { Metadata } from "next";
+import { buildPageMetadata, BRAND_NAME } from "@/lib/utils";
 
-export const metadata: Metadata = {
+const base = buildPageMetadata({
   title: "Client Case Studies & Selected Work",
   description:
-    "Review real client case studies: high-ROAS Meta ad funnels, WhatsApp AI bots, automated order systems, and sub-second e-commerce web architectures.",
-  alternates: {
-    canonical: "https://www.digizier.com/portfolio/",
-  },
-  openGraph: {
-    title: "Client Case Studies & Selected Work | Digizier",
-    description:
-      "Review real client case studies: high-ROAS Meta ad funnels, WhatsApp AI bots, automated order systems, and sub-second web architectures.",
-    url: "https://www.digizier.com/portfolio/",
+    "Review client case studies: Meta ad funnels, WhatsApp AI bots, automated booking workflows, and sub-second Next.js e-commerce builds.",
+  path: "/portfolio/",
+});
+
+export const metadata = {
+  ...base,
+  title: {
+    default: "Client Case Studies & Selected Work",
+    template: `%s | ${BRAND_NAME}`,
   },
 };
 

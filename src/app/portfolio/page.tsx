@@ -125,14 +125,22 @@ export default function PortfolioPage() {
                 ))}
               </div>
 
-              <div className="pt-2">
+              <div className="pt-2 flex items-center gap-2">
+                <Link
+                  href={`/portfolio/${project.id}/`}
+                  prefetch={false}
+                  className="flex-1 py-2.5 rounded-xl bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors"
+                >
+                  <span>Full Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
                 <a
                   href={getWhatsAppUrl(`👋 *Hi Nadir!* I saw your case study on *${project.title}* and want to discuss a similar project for my business.`)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 text-orange-700 text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors"
+                  className="py-2.5 px-3.5 rounded-xl bg-orange-50 hover:bg-orange-100 text-orange-800 text-xs font-semibold flex items-center justify-center gap-1 transition-colors"
                 >
-                  <span>Discuss Similar Project</span>
+                  <span>WhatsApp</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -153,7 +161,7 @@ export default function PortfolioPage() {
           <Link
             href="/appointment-booking/"
             prefetch={false}
-            className="w-full sm:w-auto px-7 py-3 rounded-full bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
+            className="w-full sm:w-auto px-7 py-3 rounded-full bg-orange-700 hover:bg-orange-800 text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
           >
             Schedule Discovery Session
           </Link>

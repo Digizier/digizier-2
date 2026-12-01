@@ -1,13 +1,13 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, MessageCircle, MapPin, Mail } from "lucide-react";
+import { ArrowUpRight, MessageCircle, MapPin, Mail, Phone, Clock } from "lucide-react";
 import {
   BRAND_NAME,
   FOUNDER_NAME,
-  FOUNDER_LOCATION,
   WHATSAPP_DISPLAY,
-  EMAIL_CONTACT,
+  PHONE_TEL,
+  SOCIAL_LINKS,
   getWhatsAppUrl,
 } from "@/lib/utils";
 
@@ -33,35 +33,47 @@ export default function Footer() {
                 <span className="font-extrabold text-xl text-neutral-900 tracking-tight">
                   {BRAND_NAME}
                 </span>
-                <span className="text-[10px] font-semibold text-orange-600 uppercase tracking-wide">
-                  Digital Marketer & AI Automation
+                <span className="text-[10px] font-semibold text-orange-700 uppercase tracking-wide">
+                  Digital Marketing & AI Automation • Karachi
                 </span>
               </div>
             </Link>
 
             <p className="text-sm text-neutral-600 leading-relaxed max-w-sm">
-              Digital marketing and AI automation agency founded and operated by <strong>{FOUNDER_NAME}</strong>. 
-              We help ambitious businesses scale customer acquisition with high-ROAS ad funnels and automate everyday operations with intelligent AI agents.
+              Digital marketing and AI automation agency in Karachi founded and led by <strong>{FOUNDER_NAME}</strong>.
+              We help businesses scale customer acquisition with Meta & Google Ads and automate operations with WhatsApp AI chatbots and n8n pipelines.
             </p>
 
-            {/* Semantic Postal Address for Local SEO */}
+            {/* Semantic Service-Area NAP for Local SEO */}
             <address
-              className="not-italic flex flex-col gap-1.5 text-xs text-neutral-500 pt-1"
+              className="not-italic flex flex-col gap-1.5 text-xs text-neutral-600 pt-1"
               itemScope
               itemType="https://schema.org/PostalAddress"
             >
               <div className="flex items-center gap-2">
-                <MapPin className="w-3.5 h-3.5 text-orange-500 flex-shrink-0" />
+                <MapPin className="w-3.5 h-3.5 text-orange-600 flex-shrink-0" />
                 <span>
-                  <span itemProp="streetAddress">Karachi</span>,{" "}
                   <span itemProp="addressLocality">Karachi</span>,{" "}
-                  <span itemProp="addressRegion">Sindh</span>,{" "}
+                  <span itemProp="addressRegion">Sindh</span>{" "}
                   <span itemProp="postalCode">75500</span>,{" "}
-                  <span itemProp="addressCountry">Pakistan</span> • Available Worldwide
+                  <span itemProp="addressCountry">Pakistan</span> • Service-Area Business (Karachi & Worldwide)
                 </span>
               </div>
               <div className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-orange-500 flex-shrink-0" />
+                <Phone className="w-3.5 h-3.5 text-orange-600 flex-shrink-0" />
+                <a
+                  href={`tel:${PHONE_TEL}`}
+                  className="hover:text-neutral-900 transition-colors font-medium"
+                >
+                  {WHATSAPP_DISPLAY}
+                </a>
+              </div>
+              <div className="flex items-center gap-2">
+                <Clock className="w-3.5 h-3.5 text-orange-600 flex-shrink-0" />
+                <span>Mon–Sat: 9:00 AM – 9:00 PM PKT (1 working day reply)</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Mail className="w-3.5 h-3.5 text-orange-600 flex-shrink-0" />
                 <a
                   href="mailto:info%40digizier.com"
                   className="hover:text-neutral-900 transition-colors font-medium inline-flex items-center"
@@ -69,19 +81,19 @@ export default function Footer() {
                   aria-label="Email Digizier"
                 >
                   <span>info</span>
-                  <span className="text-orange-500 font-semibold">&#64;</span>
+                  <span className="text-orange-700 font-semibold">&#64;</span>
                   <span>digizier.com</span>
                 </a>
               </div>
             </address>
 
-            {/* Social Media Channels (Fulfilling SEOptimer Social Checks) */}
+            {/* Active Social Media Channels */}
             <div className="flex items-center gap-2 pt-1">
               <a
-                href="https://www.linkedin.com/in/nadir-habib"
+                href={SOCIAL_LINKS.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-500 hover:text-white text-neutral-600 flex items-center justify-center transition-all"
+                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-700 hover:text-white text-neutral-700 flex items-center justify-center transition-all"
                 aria-label="Digizier LinkedIn Profile"
               >
                 <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
@@ -90,10 +102,10 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.facebook.com/digizier"
+                href={SOCIAL_LINKS.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-500 hover:text-white text-neutral-600 flex items-center justify-center transition-all"
+                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-700 hover:text-white text-neutral-700 flex items-center justify-center transition-all"
                 aria-label="Digizier Facebook Page"
               >
                 <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
@@ -102,10 +114,10 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.instagram.com/digizier"
+                href={SOCIAL_LINKS.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-500 hover:text-white text-neutral-600 flex items-center justify-center transition-all"
+                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-700 hover:text-white text-neutral-700 flex items-center justify-center transition-all"
                 aria-label="Digizier Instagram Profile"
               >
                 <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
@@ -114,22 +126,10 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://x.com/digizier"
+                href={SOCIAL_LINKS.youtube}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-500 hover:text-white text-neutral-600 flex items-center justify-center transition-all"
-                aria-label="Digizier X (Twitter) Profile"
-              >
-                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                </svg>
-              </a>
-
-              <a
-                href="https://www.youtube.com/@digizier"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-500 hover:text-white text-neutral-600 flex items-center justify-center transition-all"
+                className="w-8 h-8 rounded-full bg-neutral-100 hover:bg-orange-700 hover:text-white text-neutral-700 flex items-center justify-center transition-all"
                 aria-label="Digizier YouTube Channel"
               >
                 <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
@@ -147,43 +147,58 @@ export default function Footer() {
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-emerald-50 hover:bg-emerald-100 border border-emerald-200/80 text-emerald-800 text-xs font-bold transition-all shadow-sm active:scale-95"
                 aria-label="Chat on WhatsApp"
               >
-                <MessageCircle className="w-4 h-4 text-emerald-600 fill-emerald-100" />
+                <MessageCircle className="w-4 h-4 text-emerald-700 fill-emerald-100" />
                 <span>WhatsApp: {WHATSAPP_DISPLAY}</span>
               </a>
             </div>
           </div>
 
-          {/* Links: Semantic <p> column headings to strictly preserve document heading outline */}
+          {/* Links */}
           <div className="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8">
             {/* Services Col */}
             <div>
               <p className="text-xs font-bold text-neutral-900 uppercase tracking-wider mb-3">
-                Services
+                Karachi Services
               </p>
               <ul className="space-y-2 text-xs sm:text-sm text-neutral-600">
                 <li>
-                  <Link href="/services/#digital-marketing" className="hover:text-orange-600 transition-colors">
-                    Performance Marketing
+                  <Link href="/services/ai-automation-karachi/" className="hover:text-orange-700 transition-colors">
+                    AI Automation Karachi
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/#ai-agents" className="hover:text-orange-600 transition-colors">
-                    AI Agents & Bots
+                  <Link href="/services/whatsapp-ai-chatbot-karachi/" className="hover:text-orange-700 transition-colors">
+                    WhatsApp AI Chatbots
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/#n8n-automation" className="hover:text-orange-600 transition-colors">
-                    n8n Workflows
+                  <Link href="/services/n8n-automation-karachi/" className="hover:text-orange-700 transition-colors">
+                    n8n Automation
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/#web-development" className="hover:text-orange-600 transition-colors">
-                    Web & E-Commerce
+                  <Link href="/services/meta-ads-karachi/" className="hover:text-orange-700 transition-colors">
+                    Meta Ads Karachi
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/#process-automation" className="hover:text-orange-600 transition-colors">
-                    Process Automation
+                  <Link href="/services/google-ads-karachi/" className="hover:text-orange-700 transition-colors">
+                    Google Ads Karachi
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/web-development-karachi/" className="hover:text-orange-700 transition-colors">
+                    Web Development Karachi
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/ecommerce-website-karachi/" className="hover:text-orange-700 transition-colors">
+                    E-Commerce Stores
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/business-process-automation-karachi/" className="hover:text-orange-700 transition-colors">
+                    Business Process Automation
                   </Link>
                 </li>
               </ul>
@@ -192,32 +207,47 @@ export default function Footer() {
             {/* Explore Col */}
             <div>
               <p className="text-xs font-bold text-neutral-900 uppercase tracking-wider mb-3">
-                Explore
+                Explore & Industries
               </p>
               <ul className="space-y-2 text-xs sm:text-sm text-neutral-600">
                 <li>
-                  <Link href="/about/" className="hover:text-orange-600 transition-colors">
-                    About Nadir
+                  <Link href="/digital-marketing-agency-karachi/" className="hover:text-orange-700 transition-colors">
+                    Karachi Agency Hub
                   </Link>
                 </li>
                 <li>
-                  <Link href="/portfolio/" className="hover:text-orange-600 transition-colors">
-                    Selected Work
+                  <Link href="/pricing/" className="hover:text-orange-700 transition-colors">
+                    PKR Pricing Packages
                   </Link>
                 </li>
                 <li>
-                  <Link href="/blog/" className="hover:text-orange-600 transition-colors">
-                    Articles & Guides
+                  <Link href="/portfolio/" className="hover:text-orange-700 transition-colors">
+                    Client Case Studies
                   </Link>
                 </li>
                 <li>
-                  <Link href="/image-generator/" className="hover:text-orange-600 transition-colors">
-                    AI Studio
+                  <Link href="/blog/" className="hover:text-orange-700 transition-colors">
+                    Cost Guides & Blog
                   </Link>
                 </li>
                 <li>
-                  <Link href="/contact/" className="hover:text-orange-600 transition-colors">
-                    Consultation Request
+                  <Link href="/industries/ecommerce-karachi/" className="hover:text-orange-700 transition-colors">
+                    E-Commerce Karachi
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/industries/clinics-karachi/" className="hover:text-orange-700 transition-colors">
+                    Clinics & Healthcare
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/industries/real-estate-karachi/" className="hover:text-orange-700 transition-colors">
+                    Real Estate Karachi
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about/" className="hover:text-orange-700 transition-colors">
+                    About Nadir Habib
                   </Link>
                 </li>
               </ul>
@@ -234,25 +264,30 @@ export default function Footer() {
                     href={getWhatsAppUrl("Hi Nadir! I would like to consult on a marketing or automation project.")}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-emerald-700 font-medium hover:text-emerald-800"
+                    className="inline-flex items-center gap-1.5 text-emerald-800 font-medium hover:text-emerald-900"
                   >
                     <span>Instant WhatsApp</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 </li>
                 <li>
-                  <Link href="/contact/" className="hover:text-orange-600 transition-colors">
+                  <Link href="/appointment-booking/" className="hover:text-orange-700 transition-colors">
+                    Book 30-Min Strategy Call
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact/" className="hover:text-orange-700 transition-colors">
                     Project Inquiry Form
                   </Link>
                 </li>
                 <li>
                   <a
                     href="mailto:info%40digizier.com"
-                    className="hover:text-orange-600 transition-colors text-xs inline-flex items-center"
+                    className="hover:text-orange-700 transition-colors text-xs inline-flex items-center"
                     aria-label="Direct Email"
                   >
                     <span>info</span>
-                    <span className="text-orange-500 font-semibold">&#64;</span>
+                    <span className="text-orange-700 font-semibold">&#64;</span>
                     <span>digizier.com</span>
                   </a>
                 </li>
@@ -262,14 +297,14 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
-          <p>© {new Date().getFullYear()} {BRAND_NAME}. Engineered by {FOUNDER_NAME}. All rights reserved.</p>
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-600">
+          <p>© {new Date().getFullYear()} {BRAND_NAME}. Engineered by {FOUNDER_NAME} in Karachi. All rights reserved.</p>
           <div className="flex items-center gap-4">
-            <Link href="/privacy-policy/" className="hover:text-neutral-800 transition-colors">
+            <Link href="/privacy-policy/" className="hover:text-neutral-900 transition-colors">
               Privacy Policy
             </Link>
             <span>•</span>
-            <Link href="/terms/" className="hover:text-neutral-800 transition-colors">
+            <Link href="/terms/" className="hover:text-neutral-900 transition-colors">
               Terms & Conditions
             </Link>
           </div>
